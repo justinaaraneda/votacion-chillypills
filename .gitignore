@@ -1,0 +1,4 @@
+.venv/
+.streamlit/secrets.toml
+generar_tokens.py
+__pycache__/
